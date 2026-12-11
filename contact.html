@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tina Portfolio</title>
+    <style>
+      .navbar ul{
+  list-style-type: none;
+  background: linear-gradient(135deg, #010221, #010221, #010221, #010221);
+  padding:0px;
+  margin: 0px;
+  overflow:hidden;
+  display: flex;
+  justify-content: center;      
+  align-items: center;          
+}
+.navbar a{
+  color:#f9f8f8;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+}
+.navbar a:hover{
+  background-color: rgb(86, 90, 90);
+  transition:background-color 0.3 ease;
+}
+.navbar li{
+  float:left;
+  margin-left: 100px;
+}
+.navbar .brand {
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  display: block;
+  padding: 15px 20px;
+}
+    </style>
+    <link rel="icon" type="image/x-icon" href="data:image/png;base64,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">
+</head>
+<body>
+    <nav class="navbar">
+    <ul>
+      <li><span class="brand">Tina.</span></li>
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="skills.html">SKILLS</a></li>
+      <li><a href="project.html">PROJECT</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  <br><h1 align="center" style="color: rgb(253, 254, 255); margin-top: 0px;">CONTACT ME!</h1><br><br>
+  <form action="/action_page.php"></form>
+  <p align="center"><label for="name"style="color: rgb(180, 221, 240); margin-top:0px;">Enter your Name:</label></p>
+  <p align="center"><input type="text" id="name" name="name"><br></p>
+  <p align="center"><label for="email"style="color: rgb(180, 221, 240);">E-mail Address:</label></p>
+  <p align="center"><input type="email" id="email" name="email"><br></p>
+  <p align="center"><label for="sub"style="color: rgb(180, 221, 240);">E-mail Subject:</label><br></p>
+  <p align="center"><textarea id="sub" name="sub" rows="1"></textarea><br></p>
+  <p align="center"><label for="phone"style="color: rgb(180, 221, 240);">Phone Number:</label><br></p>
+  <p align="center"><input type="text" id="phone" name="phone"><br></p>
+  <p align="center"><label for="mess"style="color: rgb(180, 221, 240);">Message:</label><br></p>
+  <p align="center"><textarea id="mess" name="mess" rows="1"></textarea></p>
+  <p align="center"><input style="background-color:rgba(244, 244, 43, 0.989);"type="submit" value="Submit"></p>
+</body>
+ <style>
+body {
+  background: linear-gradient(135deg, #010221, #40158f,#f0f2f3);
+  background-size: 400% 400%;
+  justify-content: center;
+  animation: gradientBG 12s ease infinite;
+}
+</style>
+</html>

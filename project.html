@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tina Portfolio</title>
+    <style>
+        .navbar ul{
+  list-style-type: none;
+  background: linear-gradient(135deg, #010221, #010221, #010221, #010221);
+  padding:0px;
+  margin: 0px;
+  overflow:hidden;
+  display: flex;
+  justify-content: center;      
+  align-items: center;          
+}
+.navbar a{
+  color:#f9f8f8;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+}
+.navbar a:hover{
+  background-color: rgb(86, 90, 90);
+  transition:background-color 0.3 ease;
+}
+.navbar li{
+  float:left;
+  margin-left: 100px;
+}
+.navbar .brand {
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  display: block;
+  padding: 15px 20px;
+}
+    </style>
+    <link rel="icon" type="image/x-icon" href="data:image/png;base64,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">
+</head>
+<body>
+    <nav class="navbar">
+    <ul>
+      <li><span class="brand">Tina.</span></li>
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="skills.html">SKILLS</a></li>
+      <li><a href="project.html">PROJECT</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+    <section id="projects">
+    <h1 align="center" style="color: rgb(180, 221, 240);">PROJECTS:</h1>
+    <h2 align="center" style="color: rgb(246, 195, 56);">1. MINI VOTING SYSTEM:</h2>
+    <img align="right" src="https://media.licdn.com/dms/image/v2/D5612AQGvwizXtIjU7g/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1693134942657?e=2147483647&v=beta&t=783qRUm13GlxC73k3xYBKCOImK4kVYrdhCZ5lw9yU7Q" width="290" height="270"style="margin-right: 100px;">
+    <p  align="left" style="color: aliceblue; margin-left: 50px;width: 700px;">* A Mini Voting System is a small-scale application that allows users to cast votes on a particular topic, candidate, or option and then displays the results.<br>* It's commonly used in schools, offices, or during online polls.</p>
+    <h2 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">CORE FEATURES:</h2>
+    <p  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">1.Display list of candidateS<BR>2.Allow users to vote by selecting a candidate<BR>3.Count and store votes<BR>4.Display voting results<BR>5.Identify winner</p>
+    <h2 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">LANGUAGE USED:</h2>
+    <p  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">C Language<br></p>
+    <h2 align="center" style="color: rgb(246, 195, 56);">2.SIMPLE E-COMMERCE SYSTEM:</h2>
+    <p  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">*A simplified version of an online shopping platform where users can view products, add items to a cart, and place orders.<br>*It includes admin features to manage products.</p>
+     <img align="right"src="https://co-well.vn/wp-content/uploads/2019/10/best-payment-gateway-for-eCommerce-website-Top-payment-gateway-for-eCommerce-website-1200x450.png" width="290" height="290"style="margin-right: 100px;">
+    <h2 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">CORE FEATURES:</h2>
+    <h3 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;" >USER SIDE:</h3>
+    <P  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">1.User registration and login<br>2.Product catalog with images and prices<br>3.Add/remove items from cart<br>4.Checkout and order summary</P>
+    <h3 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">ADMIN SIDE:</h3>
+    <P  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">1.Admin login<br>2.Add/update/delete products<br>3.View all orders</P>
+    <h2 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">LANGUAGES AND TECHNOLOGIES USED:</h2>
+    <P  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">HTML,CSS,MySQL,Python</P>
+    <h2 align="center" style="color:rgb(246, 195, 56);">3.EVENT MANAGEMENT SYSTEM:</H2>
+    <p align="left" style="color: aliceblue;margin-left:50px;width: 700px;">*This system helps users find, register for, and manage events (conferences, workshops, meetups).<br>*Admins can create and monitor events.</p>
+    <img align="right"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrbe_lqxA0v1LhyyO8mKRrsAsOWQhDfBtw8IZIX0rNFGzGx4-oh6319XA3pT6qmMjwwG8&usqp=CAU" width="290" height="290" style="margin-right: 100px;">
+    <h2 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">CORE FEATURES:</h2>
+    <h3 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;" >USER SIDE:</h3>
+    <P  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">1.Register and login<br>2.View list of upcoming events<br>3.Register for selected events<br>4.View registered events
+    <h3 align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">ADMIN SIDE:</h3>
+    <p  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">1.Create/update/delete events<br>2.View registrations<br>3.Send notifications/reminders</p>
+    <h2  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">LANGUAGES AND TECHNOLOGIES USED:</h2>
+    <P  align="left" style="color: aliceblue;margin-left: 50px;width: 700px;">HTML,CSS,MySQL,Python,GUI</P>
+     </section>
+<style>
+body {
+  background: linear-gradient(135deg, #010221, #40158f,#f0f2f3);
+  background-size: 400% 400%;
+  justify-content: center;
+  animation: gradientBG 12s ease infinite;
+}
+img{
+    border-radius: 50%;
+}
+</style>
+    
+</body>
+</html>
